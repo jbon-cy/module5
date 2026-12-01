@@ -26,8 +26,7 @@ del obj
 
 ## Output
 ```text
-Alive
-Object is being destroyed
+file:///C:/Users/joshua/OneDrive/Pictures/Screenshots%201/Screenshot%202026-12-01%20210522.png
 ```
 
 ## Result
