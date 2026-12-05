@@ -11,38 +11,12 @@ To write a Python program using multiple inheritance to perform addition, subtra
 5. Create an object of `Derived` and display the three results.
 
 ## Program
-```python
-class Calculation1:
-    def Summation(self, a, b):
-        return a + b
-
-class Calculation2:
-    def Subtraction(self, a, b):
-        return a - b
-
-class Derived(Calculation1, Calculation2):
-    def Division(self, a, b):
-        if b == 0:
-            return "Division by zero is not possible"
-        return a / b
-
-a = float(input("Enter first number: "))
-b = float(input("Enter second number: "))
-
-obj = Derived()
-print("Addition:", obj.Summation(a, b))
-print("Subtraction:", obj.Subtraction(a, b))
-print("Division:", obj.Division(a, b))
-```
+<img width="498" height="332" alt="Screenshot 2026-12-01 211450" src="https://github.com/user-attachments/assets/174ac500-2abd-4012-ae82-a425b3f88016" />
 
 ## Sample Output
-```text
-Enter first number: 20
-Enter second number: 5
-Addition: 25.0
-Subtraction: 15.0
-Division: 4.0
-```
+<img width="363" height="135" alt="Screenshot 2026-12-01 211505" src="https://github.com/user-attachments/assets/f0023e9f-e029-4459-b132-1ea307af06d8" />
+
+
 
 ## Result
 Thus, the Python program demonstrating multiple inheritance to perform addition, subtraction, and division was executed successfully.
