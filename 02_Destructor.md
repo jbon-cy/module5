@@ -1,3 +1,4 @@
+
 # Destructor in Python
 
 ## Aim
@@ -25,10 +26,8 @@ del obj
 ```
 
 ## Output
-```text
-Alive
-Object is being destroyed
-```
+
+<img width="591" height="162" alt="Screenshot 2026-12-01 210522" src="https://github.com/user-attachments/assets/ca16ee07-9595-4173-8d19-16030f940a8b" />
 
 ## Result
 Thus, the Python program demonstrating the destructor using `__del__()` was executed successfully.
