@@ -12,18 +12,10 @@ To write a Python program to demonstrate a destructor using the `__del__()` meth
 5. Delete the object using `del`.
 
 ## Program
-```python
-class Demo:
-    def __init__(self):
-        self.status = "Alive"
-        print(self.status)
 
-    def __del__(self):
-        print("Object is being destroyed")
+<img width="886" height="418" alt="Screenshot 2026-12-01 210516" src="https://github.com/user-attachments/assets/5f2050e7-7512-42d5-990c-29a819716653" />
 
-obj = Demo()
-del obj
-```
+
 
 ## Output
 
